@@ -128,23 +128,23 @@ namespace Marathon.IO.Types
             }
             else if (typeof(TFormat) == typeof(ARGB))
             {
-                A = in_c3;
-                R = in_c0;
-                G = in_c1;
-                B = in_c2;
+                A = in_c0;
+                R = in_c1;
+                G = in_c2;
+                B = in_c3;
             }
             else if (typeof(TFormat) == typeof(ABGR))
             {
-                A = in_c3;
-                B = in_c2;
-                G = in_c1;
-                R = in_c0;
+                A = in_c0;
+                B = in_c1;
+                G = in_c2;
+                R = in_c3;
             }
             else if (typeof(TFormat) == typeof(BGRA))
             {
-                B = in_c2;
+                B = in_c0;
                 G = in_c1;
-                R = in_c0;
+                R = in_c2;
                 A = in_c3;
             }
         }
